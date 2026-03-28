@@ -8,7 +8,7 @@
 ## 🚀 Tech Stack
 
 | Layer | Technology  |
-|-------|-----------|
+|-------|---------------|
 | Frontend | Next.js 14 + TailwindCSS |
 | Backend API | Python Flask |
 | Database | MongoDB Atlas |
@@ -16,7 +16,7 @@
 | Auth | JWT + NextAuth |
 
 ---
-
+Project
 ## 📁 Project Structure
 
 ```
