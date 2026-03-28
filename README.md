@@ -1,162 +1,120 @@
-# 🚧 AI Pothole Detection System
+# 🕳️ PotholeWatch — Setup Guide
 
-An intelligent web application that detects, reports, and manages potholes using AI and modern web technologies. Users can upload images of potholes, and the system processes, stores, and notifies relevant authorities via email.
-
----
-
-## 🌟 Features
-
-* 📸 Upload pothole images
-* 🤖 AI-based pothole detection
-* ☁️ Image storage using Cloudinary
-* 🗄️ Data storage using MongoDB
-* 📧 Email notifications using Nodemailer
-* 🌐 Responsive frontend using Next.js
-* ⚙️ Backend API using Flask
+## Your Stack
+- **Frontend + API**: NextJS → Vercel (free)
+- **AI Detection**: Your Flask + Roboflow → Render.com (free)
+- **Database**: MongoDB Atlas (free)
+- **Images**: Cloudinary (free)
+- **Emails**: Resend.com (free)
 
 ---
 
-## 🛠️ Tech Stack
-
-### Frontend
-
-* Next.js (React Framework)
-* Tailwind CSS (optional styling)
-
-### Backend
-
-* Flask (Python API)
-
-### Database
-
-* MongoDB (NoSQL database)
-
-### Cloud Services
-
-* Cloudinary (Image storage)
-* Nodemailer (Email notifications)
-
----
-
-## 🔁 Workflow
-
-1. User submits a pothole report from the frontend (Next.js)
-2. Data (image + details) is sent to Flask API
-3. Flask API:
-
-   * Uploads image to Cloudinary
-   * Runs AI model (optional)
-   * Stores data in MongoDB
-   * Sends confirmation email via Nodemailer
-4. Response is sent back to frontend
-
----
-
-## 📁 Project Structure
-
-```
-AI-Pothole-Detection-System/
-│
-├── frontend/               # Next.js app
-│   ├── pages/
-│   ├── components/
-│   └── utils/
-│
-├── backend/               # Flask API
-│   ├── app.py
-│   ├── routes/
-│   ├── services/
-│   └── models/
-│
-├── .env                   # Environment variables
-├── README.md
-```
-
----
-
-## ⚙️ Installation & Setup
-
-### 1. Clone Repository
+## Step 1 — Install & Run Locally
 
 ```bash
-git clone https://github.com/your-username/ai-pothole-detection.git
-cd ai-pothole-detection
-```
-
----
-
-### 2. Setup Frontend (Next.js)
-
-```bash
-cd frontend
+cd pothole-app
 npm install
-npm run dev
 ```
 
----
-
-### 3. Setup Backend (Flask)
-
+Copy the env file:
 ```bash
-cd backend
-pip install -r requirements.txt
+cp .env.local.example .env.local
+```
+
+Fill in `.env.local` with your keys (see Step 2), then:
+```bash
+npm run dev
+# App runs at http://localhost:3000
+```
+
+Your Flask runs separately:
+```bash
+# In a different terminal
 python app.py
+# Flask runs at http://localhost:5000
 ```
 
 ---
 
-## 🔐 Environment Variables
+## Step 2 — Get Free API Keys
 
-Create a `.env` file in both frontend and backend:
+### MongoDB Atlas (Database)
+1. Go to https://cloud.mongodb.com
+2. Create free account → New Project → Free Cluster (M0)
+3. Database Access → Add user → copy username/password
+4. Network Access → Allow from anywhere (0.0.0.0/0)
+5. Connect → Drivers → copy connection string
+6. Paste into `.env.local` as `MONGODB_URI`
 
-### Backend `.env`
+### Resend (Emails)
+1. Go to https://resend.com → Sign up free
+2. API Keys → Create API Key
+3. Paste into `.env.local` as `RESEND_API_KEY`
+
+### Cloudinary (Image Storage)
+1. Go to https://cloudinary.com → Sign up free
+2. Dashboard → copy Cloud Name
+3. Settings → Upload → Add upload preset (Unsigned mode)
+4. Paste cloud name and preset into `.env.local`
+
+---
+
+## Step 3 — Create Admin User
+
+After setting up MongoDB, run once:
+```bash
+node scripts/createAdmin.js
+```
+This creates admin@potholewatch.in / admin123
+Change the email/password inside the script first!
+
+---
+
+## Step 4 — Deploy Online (Free)
+
+### Deploy Flask to Render.com
+1. Push Flask code to GitHub
+2. Go to https://render.com → New Web Service
+3. Connect GitHub repo
+4. Settings:
+   - Build command: `pip install -r requirements.txt`
+   - Start command: `gunicorn app:app`
+5. Deploy → copy your URL (e.g. https://yourapp.onrender.com)
+6. Update `NEXT_PUBLIC_FLASK_URL` in Vercel env vars
+
+### Deploy NextJS to Vercel
+1. Push this project to GitHub
+2. Go to https://vercel.com → Import project
+3. Add all environment variables from `.env.local`
+4. Deploy → your app is live! 🎉
+
+---
+
+## Pages
+
+| Page | URL | Access |
+|---|---|---|
+| Home | / | Public |
+| Report Pothole | /report | Citizen login required |
+| View Complaints | /complaints | Public |
+| Map + Heatmap | /map | Public |
+| Stats + Funding | /stats | Public |
+| Admin Dashboard | /admin | Admin login only |
+| Login | /login | Public |
+| Register | /register | Public |
+
+---
+
+## How Flask Connects to NextJS
+
+Your Flask `/detect` endpoint is called from `/pages/report.js`:
 
 ```
-MONGO_URI=your_mongodb_connection
-CLOUDINARY_URL=your_cloudinary_url
-EMAIL_USER=your_email
-EMAIL_PASS=your_password
+User uploads image on /report
+    → NextJS sends image to NEXT_PUBLIC_FLASK_URL/detect
+    → Flask calls Roboflow API
+    → Returns { status, detections: [{ confidence, severity }] }
+    → NextJS shows result + saves to MongoDB
 ```
 
----
-
-## 📧 Email Notification (Nodemailer)
-
-* Sends confirmation email when a complaint is registered
-* Ensure:
-
-  * Correct SMTP credentials
-  * App password (for Gmail)
-  * Email service is enabled
-
----
-
-## 🧠 Future Improvements
-
-* 📍 Real-time pothole tracking using maps
-* 📊 Admin dashboard for analytics
-* 🔔 Push notifications
-* 🧠 Advanced AI model integration
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork and submit pull requests.
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
-
-## 🙌 Acknowledgements
-
-* Cloudinary for image storage
-* MongoDB Atlas for database
-* Flask & Next.js communities
-
-
-
+Flask must have CORS enabled (already done in your code ✅)
