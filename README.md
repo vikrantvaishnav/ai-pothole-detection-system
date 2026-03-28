@@ -7,7 +7,7 @@
 
 ## 🚀 Tech Stack
 
-| Layer | Technology |
+| Layer | Technology  |
 |-------|-----------|
 | Frontend | Next.js 14 + TailwindCSS |
 | Backend API | Python Flask |
