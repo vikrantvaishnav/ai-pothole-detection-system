@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { getAuthenticatedUserFromRequest } from '@/lib/atlas/auth'
 import {
   createComplaint,
   createPotholeDocument,
@@ -12,6 +13,11 @@ import {
   normalizePotholeSeverity,
   parseEstimatedCost,
 } from '@/lib/potholes'
+import {
+  areReportNotificationsConfigured,
+  resolveReportNotificationRecipient,
+  sendReportCreatedNotification,
+} from '@/lib/report-notifications'
 
 export const runtime = 'nodejs'
 
@@ -73,10 +79,13 @@ async function fileToDataUrl(file: File) {
 
 export async function POST(request: NextRequest) {
   try {
+    const authenticatedUser = await getAuthenticatedUserFromRequest(request)
     const formData = await request.formData()
 
     const latitude = formData.get('latitude')?.toString()
     const longitude = formData.get('longitude')?.toString()
+    const reporterName = formData.get('reporterName')?.toString()
+    const reporterEmail = formData.get('reporterEmail')?.toString()
     const severity = formData.get('severity')?.toString()
     const size = formData.get('size')?.toString()
     const roadType = formData.get('roadType')?.toString()
@@ -95,10 +104,26 @@ export async function POST(request: NextRequest) {
     const analysisEvidence = formData.get('analysisEvidence')?.toString()
     const analysisModel = formData.get('analysisModel')?.toString()
     const photo = formData.get('photo')
+    const notificationRecipient =
+      await resolveReportNotificationRecipient({
+        reporter_email: reporterEmail,
+        reporter_name: reporterName || authenticatedUser?.full_name,
+        user_id: authenticatedUser?.id,
+      })
 
     if (!latitude || !longitude || !severity || !complaintText) {
       return NextResponse.json(
         { error: 'Missing required fields for the pothole report.' },
+        { status: 400 },
+      )
+    }
+
+    if (!notificationRecipient) {
+      return NextResponse.json(
+        {
+          error:
+            'A valid email address is required so we can send report updates.',
+        },
         { status: 400 },
       )
     }
@@ -160,6 +185,7 @@ export async function POST(request: NextRequest) {
       severity: normalizedSeverity,
       image_url: photoUrl,
       image_before_repair_url: photoUrl,
+      user_id: authenticatedUser?.id,
       ai_depth: parseDepthValue(depth),
       ai_road_type: roadType,
       ai_confidence: parseConfidenceValue(confidence),
@@ -186,38 +212,71 @@ export async function POST(request: NextRequest) {
       complaint_status: 'reported',
       complaint_id: trackingId,
       ghmc_notified: false,
+      reporter_name:
+        reporterName?.trim() || authenticatedUser?.full_name || null,
+      reporter_email: notificationRecipient.email,
       status: 'reported',
       is_public_submission: true,
     })
+    const storedPothole = pothole as Record<string, unknown> & {
+      complaint_id?: string
+      id: string
+      ticket_id?: string
+    }
 
-    await Promise.allSettled([
+    const responseTrackingId =
+      storedPothole.ticket_id ||
+      storedPothole.complaint_id ||
+      storedPothole.id ||
+      trackingId
+    const normalizedPothole = normalizePotholeRecord({
+      ...storedPothole,
+      complaint_id: storedPothole.complaint_id || trackingId,
+      ticket_id: storedPothole.ticket_id || trackingId,
+    })
+
+    const sideEffects = await Promise.allSettled([
       createComplaint({
-        pothole_id: pothole.id,
+        pothole_id: storedPothole.id,
         complaint_id: trackingId,
         complaint_text: complaintText,
         ghmc_notified: false,
         status: 'reported',
       }),
       createPotholeUpdate({
-        pothole_id: pothole.id,
+        pothole_id: storedPothole.id,
         status: 'reported',
         notes: 'Public report submitted successfully.',
       }),
+      sendReportCreatedNotification({
+        recipient: notificationRecipient,
+        details: {
+          appBaseUrl: request.nextUrl.origin,
+          description: normalizedPothole.description,
+          latitude: normalizedPothole.latitude,
+          longitude: normalizedPothole.longitude,
+          roadType: normalizedPothole.road_type,
+          severity: normalizedPothole.severity,
+          title: normalizedPothole.title,
+          trackingId: responseTrackingId,
+        },
+      }),
     ])
 
-    const responseTrackingId =
-      pothole.ticket_id || pothole.complaint_id || pothole.id || trackingId
+    for (const result of sideEffects) {
+      if (result.status === 'rejected') {
+        console.error('Public report side effect failed:', result.reason)
+      }
+    }
 
     return NextResponse.json({
       success: true,
       id: responseTrackingId,
-      potholeId: pothole.id,
+      notificationEmail: notificationRecipient.email,
+      notificationsEnabled: areReportNotificationsConfigured(),
+      potholeId: storedPothole.id,
       message: 'Pothole report submitted successfully',
-      pothole: normalizePotholeRecord({
-        ...(pothole as Record<string, unknown>),
-        complaint_id: pothole.complaint_id || trackingId,
-        ticket_id: pothole.ticket_id || trackingId,
-      }),
+      pothole: normalizedPothole,
     })
   } catch (error) {
     console.error('Error:', error)

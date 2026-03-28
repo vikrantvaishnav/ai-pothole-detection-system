@@ -131,6 +131,8 @@ export function EnhancedReportForm() {
   const [analyzingPhoto, setAnalyzingPhoto] = useState(false)
   const [latitude, setLatitude] = useState('')
   const [longitude, setLongitude] = useState('')
+  const [reporterName, setReporterName] = useState('')
+  const [reporterEmail, setReporterEmail] = useState('')
   const [severity, setSeverity] = useState<Severity>(
     defaultPhotoDetails.severity,
   )
@@ -147,6 +149,10 @@ export function EnhancedReportForm() {
   )
   const [complaintText, setComplaintText] = useState('')
   const [trackingId, setTrackingId] = useState('')
+  const [notificationEmail, setNotificationEmail] = useState('')
+  const [notificationsEnabled, setNotificationsEnabled] = useState<
+    boolean | null
+  >(null)
   const [submitting, setSubmitting] = useState(false)
   const [gpsLoading, setGpsLoading] = useState(false)
   const [analysisError, setAnalysisError] = useState('')
@@ -337,6 +343,11 @@ export function EnhancedReportForm() {
       return
     }
 
+    if (!reporterEmail.trim()) {
+      setError('Enter an email address so we can send report updates.')
+      return
+    }
+
     if (!complaintText.trim()) {
       setError('Generate or write the complaint text before submitting.')
       return
@@ -349,6 +360,8 @@ export function EnhancedReportForm() {
     submitFormData.append('photo', photo)
     submitFormData.append('latitude', latitude)
     submitFormData.append('longitude', longitude)
+    submitFormData.append('reporterName', reporterName.trim())
+    submitFormData.append('reporterEmail', reporterEmail.trim())
     submitFormData.append('severity', severity)
     submitFormData.append('size', size)
     submitFormData.append('roadType', roadType)
@@ -376,6 +389,10 @@ export function EnhancedReportForm() {
         throw new Error(payload.error || 'Failed to submit pothole report.')
       }
 
+      setNotificationEmail(
+        payload.notificationEmail || reporterEmail.trim(),
+      )
+      setNotificationsEnabled(payload.notificationsEnabled !== false)
       setTrackingId(payload.id)
     } catch (submitError) {
       setError(
@@ -414,6 +431,20 @@ export function EnhancedReportForm() {
             <p className="mt-2 text-sm text-slate-600">
               Save this ID to track progress and future updates.
             </p>
+            {notificationEmail && notificationsEnabled !== false ? (
+              <p className="mt-2 text-sm text-slate-600">
+                Email updates will be sent to{' '}
+                <span className="font-medium text-slate-900">
+                  {notificationEmail}
+                </span>
+                .
+              </p>
+            ) : notificationEmail ? (
+              <p className="mt-2 text-sm text-slate-600">
+                This report is saved for tracking, but email delivery is not
+                configured on the server yet.
+              </p>
+            ) : null}
           </div>
 
           <div className="grid gap-4 md:grid-cols-3">
@@ -612,7 +643,7 @@ export function EnhancedReportForm() {
                 Step 2
               </span>
               <h2 className="text-lg font-semibold text-slate-900">
-                Capture pothole location
+                Capture location and contact info
               </h2>
             </div>
 
@@ -674,6 +705,43 @@ export function EnhancedReportForm() {
                   placeholder="e.g. 78.486671"
                   required
                 />
+              </div>
+            </div>
+
+            <div className="mt-6 border-t border-slate-200 pt-6">
+              <div className="mb-4">
+                <p className="text-sm font-semibold text-slate-900">
+                  Email updates
+                </p>
+                <p className="mt-1 text-sm text-slate-600">
+                  We will send a confirmation when the report is created and
+                  another update when it is resolved.
+                </p>
+              </div>
+
+              <div className="grid gap-4 md:grid-cols-2">
+                <div>
+                  <label className="mb-2 block text-sm font-medium text-slate-700">
+                    Your name
+                  </label>
+                  <Input
+                    value={reporterName}
+                    onChange={(event) => setReporterName(event.target.value)}
+                    placeholder="Optional"
+                  />
+                </div>
+                <div>
+                  <label className="mb-2 block text-sm font-medium text-slate-700">
+                    Email for updates
+                  </label>
+                  <Input
+                    type="email"
+                    value={reporterEmail}
+                    onChange={(event) => setReporterEmail(event.target.value)}
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
               </div>
             </div>
           </Card>

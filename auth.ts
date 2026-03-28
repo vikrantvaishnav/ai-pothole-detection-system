@@ -242,9 +242,10 @@ export const authOptions: NextAuthOptions = {
     },
     async signIn({ account, profile, user }) {
       if (account?.provider === 'google') {
+        const googleProfile = profile as { email_verified?: boolean } | null
         const emailVerified =
-          typeof profile?.email_verified === 'boolean'
-            ? profile.email_verified
+          typeof googleProfile?.email_verified === 'boolean'
+            ? googleProfile.email_verified
             : true
 
         if (!emailVerified) {

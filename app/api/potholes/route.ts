@@ -18,6 +18,7 @@ import {
   parseEstimatedCost,
   sortPotholesByPriority,
 } from '@/lib/potholes'
+import { sendReportCreatedNotification } from '@/lib/report-notifications'
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url)
@@ -108,9 +109,15 @@ export async function POST(request: NextRequest) {
     ticket_id: trackingId,
     complaint_id: trackingId,
     complaint_status: 'reported',
+    reporter_name: user.full_name ?? null,
+    reporter_email: user.email,
   })
 
-  await Promise.allSettled([
+  const normalizedPothole = normalizePotholeRecord(
+    data as Record<string, unknown>,
+  )
+
+  const sideEffects = await Promise.allSettled([
     createPotholeUpdate({
       pothole_id: data.id,
       status: 'reported',
@@ -123,10 +130,32 @@ export async function POST(request: NextRequest) {
       ghmc_notified: false,
       status: 'reported',
     }),
+    sendReportCreatedNotification({
+      recipient: {
+        email: user.email,
+        name: user.full_name ?? null,
+      },
+      details: {
+        appBaseUrl: request.nextUrl.origin,
+        description: normalizedPothole.description,
+        latitude: normalizedPothole.latitude,
+        longitude: normalizedPothole.longitude,
+        roadType: normalizedPothole.road_type,
+        severity: normalizedPothole.severity,
+        title: normalizedPothole.title,
+        trackingId: normalizedPothole.ticket_id || normalizedPothole.id,
+      },
+    }),
   ])
 
+  for (const result of sideEffects) {
+    if (result.status === 'rejected') {
+      console.error('Signed-in report side effect failed:', result.reason)
+    }
+  }
+
   return NextResponse.json(
-    normalizePotholeRecord(data as Record<string, unknown>),
+    normalizedPothole,
     { status: 201 },
   )
 }

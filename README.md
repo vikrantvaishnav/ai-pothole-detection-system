@@ -14,6 +14,7 @@ The app supports two main audiences:
 - Public dashboard at `/public` with live stats, latest activity, and a citywide pothole map
 - Public report flow at `/public/report` with photo upload, GPS capture, AI pothole analysis, complaint drafting, and tracking ID generation
 - Public tracking page at `/public/track` for status timeline, repair progress, and update history
+- Optional email notifications on report submission and resolution
 - User authentication with NextAuth using credentials and optional Google or GitHub OAuth
 - Protected user workspace at `/protected`, `/protected/map`, `/protected/analytics`, `/protected/potholes`, and `/protected/admin`
 - Separate admin login flow at `/admin-login` and `/admin/dashboard`
@@ -184,6 +185,13 @@ http://localhost:3000/api/auth/callback/google
 | `GEMINI_API_KEY` | Enable chatbot and image analysis |
 | `GEMINI_MODEL` | Override default chat model |
 | `GEMINI_VISION_MODEL` | Override default vision model |
+
+### Optional email notifications
+
+| Variable | Purpose |
+| --- | --- |
+| `RESEND_API_KEY` | Enable delivery through Resend |
+| `NOTIFICATION_FROM_EMAIL` | Verified sender used for report emails |
 
 ### Optional Atlas Data API fallback
 

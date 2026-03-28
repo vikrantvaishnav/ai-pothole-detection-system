@@ -20,6 +20,10 @@ import {
   normalizePotholeStatus,
   normalizePotholeUpdate,
 } from '@/lib/potholes'
+import {
+  resolveReportNotificationRecipient,
+  sendReportResolvedNotification,
+} from '@/lib/report-notifications'
 
 async function findPotholeByLookupId(lookupId: string) {
   let potholeData = await findPotholeDocumentById(lookupId)
@@ -69,19 +73,26 @@ export async function GET(
     return NextResponse.json({ error: 'Pothole not found' }, { status: 404 })
   }
 
+  const potholeData = result.potholeData as Record<string, unknown> & {
+    complaint_id?: unknown
+    complaint_status?: unknown
+    ghmc_notified?: unknown
+    id: string
+  }
+
   return NextResponse.json(
     normalizePotholeRecord({
-      ...result.potholeData,
+      ...potholeData,
       complaint_id:
-        result.potholeData.complaint_id ??
+        potholeData.complaint_id ??
         result.complaintData?.complaint_id ??
         lookupId,
       complaint_status:
-        result.potholeData.complaint_status ??
+        potholeData.complaint_status ??
         result.complaintData?.status ??
         null,
       ghmc_notified:
-        result.potholeData.ghmc_notified ??
+        potholeData.ghmc_notified ??
         result.complaintData?.ghmc_notified ??
         false,
       updates: result.updates as Record<string, unknown>[],
@@ -106,7 +117,16 @@ export async function PATCH(
     return NextResponse.json({ error: 'Pothole not found' }, { status: 404 })
   }
 
+  const storedPothole = existingPothole as Record<string, unknown> & {
+    id: string
+    reporter_email?: unknown
+    reporter_name?: unknown
+    status?: unknown
+    user_id?: unknown
+  }
+
   const body = await request.json()
+  const previousStatus = normalizePotholeStatus(storedPothole.status)
   const normalizedStatus = normalizePotholeStatus(body.status)
   const updateText =
     typeof body.updateText === 'string' && body.updateText.trim()
@@ -135,6 +155,46 @@ export async function PATCH(
     status: normalizedStatus,
     updated_at: timestamp,
   })
+
+  if (
+    previousStatus !== 'resolved' &&
+    normalizedStatus === 'resolved'
+  ) {
+    const notificationRecipient =
+      await resolveReportNotificationRecipient(storedPothole)
+
+    if (notificationRecipient) {
+      const normalizedPothole = normalizePotholeRecord(
+        storedPothole,
+      )
+      const trackingId =
+        normalizedPothole.ticket_id ||
+        normalizedPothole.complaint_id ||
+        normalizedPothole.id
+
+      const notificationResult = await Promise.allSettled([
+        sendReportResolvedNotification({
+          recipient: notificationRecipient,
+          details: {
+            appBaseUrl: request.nextUrl.origin,
+            severity: normalizedPothole.severity,
+            title: normalizedPothole.title,
+            trackingId,
+            updateText,
+          },
+        }),
+      ])
+
+      for (const result of notificationResult) {
+        if (result.status === 'rejected') {
+          console.error(
+            'Report resolution notification failed:',
+            result.reason,
+          )
+        }
+      }
+    }
+  }
 
   return NextResponse.json(
     normalizePotholeUpdate(data as Record<string, unknown>),

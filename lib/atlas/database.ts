@@ -19,7 +19,7 @@ export const atlasCollections = {
   users: 'users',
 } as const
 
-export interface AtlasUserRecord {
+export interface AtlasUserRecord extends Record<string, unknown> {
   id: string
   email: string
   full_name?: string | null
@@ -29,7 +29,7 @@ export interface AtlasUserRecord {
   last_login_at?: string | null
 }
 
-export interface AtlasAdminUserRecord {
+export interface AtlasAdminUserRecord extends Record<string, unknown> {
   id: string
   email: string
   full_name?: string | null
