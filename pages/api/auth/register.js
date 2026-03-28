@@ -30,7 +30,6 @@ export default async function handler(req, res) {
 
 
 
-    // 🔥 SEND EMAIL
 
 
     const token = signToken({
