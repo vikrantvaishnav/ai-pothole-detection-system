@@ -1,0 +1,13 @@
+▲ Next.js 16.2.0 (Turbopack)
+- Local:         http://localhost:3102
+- Network:       http://192.168.68.86:3102
+- Environments: .env.local
+✓ Ready in 900ms
+Creating turbopack project {
+  dir: 'C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system',
+  testMode: true
+}
+- Experiments (use with caution):
+  · cpus: 1
+
+○ Compiling / ...

@@ -1,0 +1,11 @@
+▲ Next.js 16.2.0 (webpack)
+- Local:         http://localhost:3101
+- Network:       http://192.168.68.86:3101
+- Environments: .env.local
+✓ Ready in 1168ms
+- Experiments (use with caution):
+  · cpus: 1
+
+○ Compiling / ...
+ GET / 200 in 9.2s (next.js: 8.2s, application-code: 966ms)
+[?25h

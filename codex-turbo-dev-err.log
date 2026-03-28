@@ -1,0 +1,421 @@
+Error: Can't resolve 'tailwindcss' in 'C:\Users\Vikrant\Desktop\HackathonProject_Pithole'
+    [2m[at finishWithoutResolve (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:586:18)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:678:14][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:16:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m {
+  details: "resolve 'tailwindcss' in 'C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole'\n" +
+    '  Parsed request is a module\n' +
+    '  No description file found in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole or above\n' +
+    '  resolve as module\n' +
+    "    C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\Desktop\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\node_modules doesn't exist or is not a directory\n" +
+    '    looking for modules in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\n' +
+    '      single file module\n' +
+    '        using description file: C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\package.json (relative path: ./dist/bin/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/dist/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/node_modules/tailwindcss)\n' +
+    '          no extension\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist\n" +
+    '          .css\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss.css doesn't exist\n" +
+    "      C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist"
+}
+
+
+#
+# Fatal error in , line 0
+# Out of memory: HashMap::Initialize
+#
+#
+#
+#FailureMessage Object: 00000027405FABB0
+----- Native stack trace -----
+
+ 1: 00007FF77077A2ED 
+ 2: 00007FF77065BDEF 
+ 3: 00007FF771855755 
+ 4: 00007FF771240FD3 
+ 5: 00007FF771240A66 
+ 6: 00007FF771240D0B 
+ 7: 00007FF771240BA8 
+ 8: 00007FF770DF6AF1 
+ 9: 00007FF770E34D89 
+10: 00007FF770E35554 
+11: 00007FF770E2A768 
+12: 00007FF770E29A15 
+13: 00007FF770E2B178 
+14: 00007FF770E1C053 
+15: 00007FF770E303A7 
+16: 00007FF770E155AC 
+17: 00007FF7711C88F0 
+18: 00007FF7711CE048 
+19: 00007FF77124A879 
+20: 00007FF77124A5B4 
+21: 00007FF7706EF574 
+22: 00007FF7706EFB22 
+23: 00007FF71124FA64 
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\Vikrant\AppData\Local\Temp\next-panic-c361c120b42981e42bc28f5343f180b0.log.
+
+To help make Turbopack better, report this error by clicking here: https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20reading%20file%20C%3A%5CUsers%5CVikrant%5CDesktop%5CHackathonProject_Pithole%5Cai-pothole-detection-system%5C.next%5Cdev%5Cserver%5Cmiddleware.js&body=Turbopack%20version%3A%20%600ca967b8%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0Areading%20file%20C%3A%5CUsers%5CVikrant%5CDesktop%5CHackathonProject_Pithole%5Cai-pothole-detection-system%5C.next%5Cdev%5Cserver%5Cmiddleware.js%0A%0ACaused%20by%3A%0A-%20Insufficient%20system%20resources%20exist%20to%20complete%20the%20requested%20service.%20%28os%20error%201450%29%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace
+-----
+
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+[Server HMR] Subscription error: Error [TurbopackInternalError]: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js
+
+Caused by:
+- Insufficient system resources exist to complete the requested service. (os error 1450)
+    at <unknown> (TurbopackInternalError: reading file C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\.next\dev\server\middleware.js) {
+  location: undefined
+}
+
+<--- Last few GCs --->
+
+[32360:0000029AB38F5000]     7307 ms: Scavenge 6.4 (7.0) -> 6.3 (8.5) MB, pooled: 0 MB, 4.22 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+
+ 1: 00007FF77077A2ED node::SetCppgcReference+17725
+ 2: 00007FF7706E1EA8 v8::base::CPU::num_virtual_address_bits+92328
+ 3: 00007FF771262EE1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 4: 00007FF77124FB66 v8::Function::Experimental_IsNopFunction+2870
+ 5: 00007FF770D1EB3B v8::SnapshotCreator::GetIsolate+52395
+ 6: 00007FF770E1E9D3 v8::base::Thread::StartSynchronously+174243
+ 7: 00007FF770E30F3F v8::base::Thread::StartSynchronously+249359
+ 8: 00007FF770E1BA7A v8::base::Thread::StartSynchronously+162122
+ 9: 00007FF770E2D358 v8::base::Thread::StartSynchronously+234024
+10: 00007FF770E215A7 v8::base::Thread::StartSynchronously+185463
+11: 00007FF770E26DCF v8::base::Thread::StartSynchronously+208031
+12: 00007FF770E2B915 v8::base::Thread::StartSynchronously+227301
+13: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+14: 00007FF770E2B9EF v8::base::Thread::StartSynchronously+227519
+15: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+16: 00007FF770E2B9EF v8::base::Thread::StartSynchronously+227519
+17: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+18: 00007FF770E2B9EF v8::base::Thread::StartSynchronously+227519
+19: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+20: 00007FF770E2B9EF v8::base::Thread::StartSynchronously+227519
+21: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+22: 00007FF770E2B9EF v8::base::Thread::StartSynchronously+227519
+23: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+24: 00007FF770E2B9EF v8::base::Thread::StartSynchronously+227519
+25: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+26: 00007FF770E2B9EF v8::base::Thread::StartSynchronously+227519
+27: 00007FF770E3226B v8::base::Thread::StartSynchronously+254267
+28: 00007FF770E2A768 v8::base::Thread::StartSynchronously+222776
+29: 00007FF770E29A15 v8::base::Thread::StartSynchronously+219365
+30: 00007FF770E2B178 v8::base::Thread::StartSynchronously+225352
+31: 00007FF770E2493C v8::base::Thread::StartSynchronously+198668
+32: 00007FF770E23FCB v8::base::Thread::StartSynchronously+196251
+33: 00007FF770E23CEF v8::base::Thread::StartSynchronously+195519
+34: 00007FF770E23413 v8::base::Thread::StartSynchronously+193251
+35: 00007FF770E2A768 v8::base::Thread::StartSynchronously+222776
+36: 00007FF770E211EB v8::base::Thread::StartSynchronously+184507
+37: 00007FF770E1B745 v8::base::Thread::StartSynchronously+161301
+38: 00007FF770E29F6E v8::base::Thread::StartSynchronously+220734
+39: 00007FF770E15310 v8::base::Thread::StartSynchronously+135648
+40: 00007FF7711C6E7D v8::SharedValueConveyor::SharedValueConveyor+16461
+41: 00007FF7711C68AA v8::SharedValueConveyor::SharedValueConveyor+14970
+42: 00007FF770D92B87 v8::base::AddressSpaceReservation::AddressSpaceReservation+359127
+43: 00007FF7112ED4BA 
+Error: Can't resolve 'tailwindcss' in 'C:\Users\Vikrant\Desktop\HackathonProject_Pithole'
+    [2m[at finishWithoutResolve (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:586:18)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:678:14][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:16:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m {
+  details: "resolve 'tailwindcss' in 'C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole'\n" +
+    '  Parsed request is a module\n' +
+    '  No description file found in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole or above\n' +
+    '  resolve as module\n' +
+    "    C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\Desktop\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\node_modules doesn't exist or is not a directory\n" +
+    '    looking for modules in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\n' +
+    '      single file module\n' +
+    '        using description file: C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\package.json (relative path: ./dist/bin/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/dist/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/node_modules/tailwindcss)\n' +
+    '          no extension\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist\n" +
+    '          .css\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss.css doesn't exist\n" +
+    "      C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist"
+}
+Error: Can't resolve 'tailwindcss' in 'C:\Users\Vikrant\Desktop\HackathonProject_Pithole'
+    [2m[at finishWithoutResolve (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:586:18)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:678:14][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:16:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m {
+  details: "resolve 'tailwindcss' in 'C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole'\n" +
+    '  Parsed request is a module\n' +
+    '  No description file found in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole or above\n' +
+    '  resolve as module\n' +
+    "    C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\Desktop\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\node_modules doesn't exist or is not a directory\n" +
+    '    looking for modules in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\n' +
+    '      single file module\n' +
+    '        using description file: C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\package.json (relative path: ./dist/bin/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/dist/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/node_modules/tailwindcss)\n' +
+    '          no extension\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist\n" +
+    '          .css\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss.css doesn't exist\n" +
+    "      C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist"
+}
+Error: Can't resolve 'tailwindcss' in 'C:\Users\Vikrant\Desktop\HackathonProject_Pithole'
+    [2m[at finishWithoutResolve (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:586:18)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:678:14][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:16:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m
+    [2m[at C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\enhanced-resolve@5.19.0\node_modules\enhanced-resolve\lib\Resolver.js:739:5][0m
+    [2m[at eval (eval at create (C:\Users\Vikrant\Desktop\HackathonProject_Pithole\ai-pothole-detection-system\node_modules\.pnpm\tapable@2.3.0\node_modules\tapable\lib\HookCodeFactory.js:31:10), <anonymous>:15:1)][0m {
+  details: "resolve 'tailwindcss' in 'C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole'\n" +
+    '  Parsed request is a module\n' +
+    '  No description file found in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole or above\n' +
+    '  resolve as module\n' +
+    "    C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\Desktop\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\Vikrant\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\Users\\node_modules doesn't exist or is not a directory\n" +
+    "    C:\\node_modules doesn't exist or is not a directory\n" +
+    '    looking for modules in C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\n' +
+    '      single file module\n' +
+    '        using description file: C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\package.json (relative path: ./dist/bin/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/dist/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules;C:/Users/Vikrant/Desktop/HackathonProject_Pithole/ai-pothole-detection-system/node_modules/.pnpm/node_modules/tailwindcss)\n' +
+    '          no extension\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist\n" +
+    '          .css\n' +
+    "            C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss.css doesn't exist\n" +
+    "      C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\next@16.2.0_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules;C:\\Users\\Vikrant\\Desktop\\HackathonProject_Pithole\\ai-pothole-detection-system\\node_modules\\.pnpm\\node_modules\\tailwindcss doesn't exist"
+}
+
+<--- Last few GCs --->
+
+[6128:000002188BE41000]     9519 ms: Scavenge 6.4 (7.0) -> 5.6 (7.9) MB, pooled: 0 MB, 21.07 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+[6128:000002188BE41000]     9594 ms: Scavenge 6.2 (7.9) -> 6.0 (7.2) MB, pooled: 1 MB, 4.16 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+<--- Last few GCs --->
+
+
+[30796:000001BE56701000]     9441 ms: Scavenge 6.4 (7.0) -> 5.6 (7.7) MB, pooled: 0 MB, 7.21 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+[30796:000001BE56701000]     9550 ms: Scavenge 6.3 (7.7) -> 6.1 (7.2) MB, pooled: 1 MB, 6.50 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+<--- JS stacktrace --->
+
+
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+
+----- Native stack trace -----
+<--- JS stacktrace --->
+
+
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF77077A2ED node::SetCppgcReference+17725
+ 2: 00007FF7706E1EA8 v8::base::CPU::num_virtual_address_bits+92328
+ 3: 00007FF771262EE1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 4: 00007FF77124FB66 v8::Function::Experimental_IsNopFunction+2870
+ 5: 00007FF77109CDC0 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+31456
+ 6: 00007FF7710558D3 v8::PrimitiveArray::Length+130291
+ 7: 00007FF7710A5F0F v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+68655
+ 8: 00007FF771096752 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+5234
+ 9: 00007FF771092155 v8::CpuProfileNode::GetScriptResourceNameStr+188453
+10: 00007FF770A154CD BIO_ssl_shutdown+189
+11: 7FF8000000000000 
+ 1: 00007FF77077A2ED 
+ 2: 00007FF7706E1EA8 
+ 3: 00007FF771262EE1 
+ 4: 00007FF77124FB66 
+ 5: 00007FF77109CDC0 
+ 6: 00007FF7710558D3 
+ 7: 00007FF7710A5F0F 
+ 8: 00007FF771096752 
+ 9: 00007FF771092155 
+10: 00007FF770A154CD 
+11: 7FF8000000000000 
+
+<--- Last few GCs --->
+
+[32704:0000022B890C1000]     9354 ms: Scavenge 6.4 (7.0) -> 6.3 (8.5) MB, pooled: 0 MB, 5.05 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[32704:0000022B890C1000]     9509 ms: Scavenge 7.0 (8.5) -> 6.8 (9.0) MB, pooled: 0 MB, 7.61 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[32704:0000022B890C1000]    10835 ms: Scavenge 7.8 (9.2) -> 7.4 (8.7) MB, pooled: 1 MB, 5.97 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: NewSpace::EnsureCurrentCapacity Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF77077A2ED node::SetCppgcReference+17725
+ 2: 00007FF7706E1EA8 v8::base::CPU::num_virtual_address_bits+92328
+ 3: 00007FF771262EE1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 4: 00007FF77124FB66 v8::Function::Experimental_IsNopFunction+2870
+ 5: 00007FF77109CDC0 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+31456
+ 6: 00007FF77107A8A2 v8::CpuProfileNode::GetScriptResourceNameStr+92018
+ 7: 00007FF7710A398B v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+59051
+ 8: 00007FF7710A5F7B v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+68763
+ 9: 00007FF771096752 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+5234
+10: 00007FF771092155 v8::CpuProfileNode::GetScriptResourceNameStr+188453
+11: 00007FF770A154CD BIO_ssl_shutdown+189
+12: 7FF8000000000000 
+
+
+#
+# Fatal error in , line 0
+# Out of memory: HashMap::Initialize
+#
+#
+#
+#FailureMessage Object: 000000EA7B1FADE0
+----- Native stack trace -----
+
+ 1: 00007FF77077A2ED 
+ 2: 00007FF77065BDEF 
+ 3: 00007FF771855755 
+ 4: 00007FF771240FD3 
+ 5: 00007FF771240A66 
+ 6: 00007FF771240D0B 
+ 7: 00007FF771240BA8 
+ 8: 00007FF770DF6AF1 
+ 9: 00007FF770E34D89 
+10: 00007FF770E35554 
+11: 00007FF770E2A768 
+12: 00007FF770E29A15 
+13: 00007FF770E2B178 
+14: 00007FF770E1C053 
+15: 00007FF770E303A7 
+16: 00007FF770E155AC 
+17: 00007FF7711C88F0 
+18: 00007FF7711CE048 
+19: 00007FF77124A879 
+20: 00007FF77124A5B4 
+21: 00007FF7706EF574 
+22: 00007FF7706EFB22 
+23: 00007FF71124FA64 
+
+thread 'tokio-runtime-worker' (3404) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.43.0\src\runtime\io\driver.rs:157:23:
+unexpected error when polling the I/O driver: Os { code: 1450, kind: Uncategorized, message: "Insufficient system resources exist to complete the requested service." }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'tokio-runtime-worker' (31696) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (22748) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (31856) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (28748) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (25168) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (28424) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (14032) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (31532) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (27416) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (10764) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (2268) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (30348) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (21320) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (26100) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)
+
+thread 'tokio-runtime-worker' (32492) panicked at C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.0.3\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)

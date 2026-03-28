@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { AlertCircle, ArrowRight, CheckCircle2, Landmark, Users } from 'lucide-react'
-import { createClient } from '@/lib/supabase/server'
+import { listPotholeDocuments } from '@/lib/atlas/database'
 import { PotholeMapDashboard } from '@/components/pothole-map-dashboard'
 import { PublicNavbar } from '@/components/public-navbar'
 import { Button } from '@/components/ui/button'
@@ -8,20 +8,13 @@ import { Card } from '@/components/ui/card'
 import { buildDashboardStats } from '@/lib/dashboard'
 import { normalizePotholeList, sortPotholesByPriority } from '@/lib/potholes'
 
+export const dynamic = 'force-dynamic'
+
 export default async function PublicDashboard() {
-  const supabase = await createClient()
-
-  const { data: potholes, error } = await supabase
-    .from('potholes')
-    .select('*')
-    .order('created_at', { ascending: false })
-
-  if (error) {
-    throw new Error(error.message)
-  }
+  const potholes = await listPotholeDocuments()
 
   const normalizedPotholes = sortPotholesByPriority(
-    normalizePotholeList(potholes as Record<string, unknown>[] | undefined),
+    normalizePotholeList(potholes),
   )
   const stats = buildDashboardStats(normalizedPotholes)
 

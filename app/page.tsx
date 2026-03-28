@@ -1,14 +1,11 @@
-import { createClient } from '@/lib/supabase/server'
+import { getAuthenticatedUser } from '@/lib/atlas/auth'
+import { AuthSignOutButton } from '@/components/auth-sign-out-button'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
 
 export default async function Home() {
-  const supabase = await createClient()
-
-  const {
-    data: { user },
-  } = await supabase.auth.getUser()
+  const user = await getAuthenticatedUser()
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted">
@@ -26,9 +23,7 @@ export default async function Home() {
               <Button variant="outline">Admin Login</Button>
             </Link>
             {user ? (
-              <form action="/auth/sign-out" method="post">
-                <Button variant="outline">Sign Out</Button>
-              </form>
+              <AuthSignOutButton variant="outline">Sign Out</AuthSignOutButton>
             ) : (
               <>
                 <Link href="/auth/login">
@@ -136,7 +131,7 @@ export default async function Home() {
                 icon: '🔐',
                 title: 'Secure Access',
                 description:
-                  'Protected accounts with Supabase authentication',
+                  'Protected accounts with NextAuth-secured sessions',
               },
               {
                 icon: '🎯',

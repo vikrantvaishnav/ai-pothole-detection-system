@@ -1,0 +1,16 @@
+
+> my-project@0.1.0 dev C:\Users\Vikrant\Downloads\Compressed\PotholeFix
+> next dev
+
+▲ Next.js 16.2.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.10.36:3000
+- Environments: .env.local
+✓ Ready in 924ms
+Creating turbopack project {
+  dir: 'C:\\Users\\Vikrant\\Downloads\\Compressed\\PotholeFix',
+  testMode: true
+}
+- Experiments (use with caution):
+  · cpus: 1
+
