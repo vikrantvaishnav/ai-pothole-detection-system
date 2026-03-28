@@ -1,7 +1,6 @@
 import clientPromise from '@/lib/mongodb';
 import { signToken } from '@/lib/jwt';
 import bcrypt from 'bcryptjs';
-import nodemailer from "nodemailer";
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).end();
@@ -29,32 +28,10 @@ export default async function handler(req, res) {
       created_at: new Date()
     });
 
-    // 🔥 CREATE TRANSPORTER HERE (safer)
-    const transporter = nodemailer.createTransport({
-      service: "gmail",
-      auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
-      },
-    });
+
 
     // 🔥 SEND EMAIL
-    try {
-      await transporter.sendMail({
-        from: process.env.EMAIL_USER,
-        to: email,
-        subject: "Welcome to PotholeWatch 🎉",
-        html: `
-          <h2>Welcome ${name} 👋</h2>
-          <p>Your account has been created successfully.</p>
-          <p>Now you can report potholes 🚧</p>
-        `,
-      });
 
-      console.log("✅ Email sent");
-    } catch (err) {
-      console.log("❌ Email error:", err.message);
-    }
 
     const token = signToken({
       id: result.insertedId.toString(),
